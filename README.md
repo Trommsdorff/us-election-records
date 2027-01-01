@@ -16,7 +16,7 @@ Compiled by [PolitiFinder](https://politifinder.com) (137 Finder LLC). Licensed
 |---|---|
 | **File** | `politifinder_election_records.csv` (+ `.json`) |
 | **Rows** | 115 (one per record entry, ~12 record categories) |
-| **Version** | 1.0.4 · data current as of 2026-11-27 |
+| **Version** | 1.0.5 · data current as of 2027-01-01 |
 | **License** | CC BY 4.0 |
 | **Landing page** | https://politifinder.com/data |
 
@@ -65,7 +65,7 @@ https://politifinder.com/methodology and `NOTICE.md`.
 
 ## How to cite
 
-PolitiFinder. (2026). *U.S. Election Records* (Version 1.0.4) [Data set]. 137 Finder
+PolitiFinder. (2027). *U.S. Election Records* (Version 1.0.5) [Data set]. 137 Finder
 LLC. https://politifinder.com/data
 
 Attribution (CC BY 4.0):
@@ -75,6 +75,15 @@ Attribution (CC BY 4.0):
 
 ## Changelog
 
+- **1.0.5 (2027-01-01):** Two record lists changed; the other eleven are identical to
+  1.0.4. "Strongest third-party / independent runs" #5, the Progressive run of 1924,
+  now reads Robert M. La Follette, 4,822,856 votes. The Clerk of the House's
+  statistics of that election and the National Archives both print that total; 1.0.4
+  had 4,831,706. His page is now https://politifinder.com/p/robert-m-la-follette (the
+  address in 1.0.4 redirects to it). "Youngest U.S. senators ever elected" now counts
+  the Wisconsin special election of 1925: Robert M. La Follette Jr., elected at 30,
+  enters at #3, so Edward M. Kennedy and Don Nickles are one place lower and
+  Russell B. Long leaves the top five.
 - **1.0.4 (2026-11-27):** Two record lists changed; the other eleven are identical to
   1.0.3, and no record moved. "Closest U.S. House elections" #5 (Indiana 1960, 12
   votes) now names its winner George O. Chambers, the name on his profile since the

@@ -1070,14 +1070,14 @@
   {
     "record": "Strongest third-party / independent runs",
     "rank": 5,
-    "subject": "Robert La Follette",
+    "subject": "Robert M. La Follette",
     "detail": "Progressive party",
     "metric": "popular votes",
-    "value": 4831706,
+    "value": 4822856,
     "unit": "votes",
     "year": 1924,
     "office": "President",
-    "url": "https://politifinder.com/p/robert-la-follette"
+    "url": "https://politifinder.com/p/robert-m-la-follette"
   },
   {
     "record": "Strongest third-party / independent runs",
@@ -1166,6 +1166,18 @@
   {
     "record": "Youngest U.S. senators ever elected",
     "rank": 3,
+    "subject": "Robert M. La Follette Jr.",
+    "detail": "Wisconsin",
+    "metric": "age at election",
+    "value": 30,
+    "unit": "years",
+    "year": 1925,
+    "office": "U.S. Senate",
+    "url": "https://politifinder.com/p/robert-la-follette-wisconsin"
+  },
+  {
+    "record": "Youngest U.S. senators ever elected",
+    "rank": 4,
     "subject": "Edward M. Kennedy",
     "detail": "Massachusetts",
     "metric": "age at election",
@@ -1177,7 +1189,7 @@
   },
   {
     "record": "Youngest U.S. senators ever elected",
-    "rank": 4,
+    "rank": 5,
     "subject": "Don Nickles",
     "detail": "Oklahoma",
     "metric": "age at election",
@@ -1186,18 +1198,6 @@
     "year": 1980,
     "office": "U.S. Senate",
     "url": "https://politifinder.com/p/don-nickles"
-  },
-  {
-    "record": "Youngest U.S. senators ever elected",
-    "rank": 5,
-    "subject": "Russell B. Long",
-    "detail": "Louisiana",
-    "metric": "age at election",
-    "value": 32,
-    "unit": "years",
-    "year": 1950,
-    "office": "U.S. Senate",
-    "url": "https://politifinder.com/p/russell-long"
   },
   {
     "record": "Oldest U.S. senators ever elected",
